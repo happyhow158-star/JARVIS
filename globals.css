@@ -1,0 +1,9 @@
+@import "tailwindcss";
+:root{color-scheme:dark;--bg:#080a12;--panel:#101421;--line:#20283a;--muted:#8992a8;--accent:#8b7cff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#202044 0%,#0b0e18 42%,#080a12 75%);color:#f4f5fb;font-family:Arial,Helvetica,sans-serif}
+button,input,textarea{font:inherit}button{cursor:pointer}
+.glass{background:linear-gradient(145deg,rgba(22,27,44,.94),rgba(13,17,29,.94));border:1px solid rgba(130,145,190,.16);box-shadow:0 18px 60px rgba(0,0,0,.24)}
+.sidebar{background:rgba(9,12,21,.88);border-right:1px solid var(--line)}
+.purple{background:linear-gradient(135deg,#8d7cff,#5d62dc);box-shadow:0 8px 28px #665ce044}
+.inputbox{background:#0b0f1a;border:1px solid #293149;outline:none}.inputbox:focus{border-color:#8175f4;box-shadow:0 0 0 3px #8175f422}
+.markdown p{margin:.45rem 0;line-height:1.65}.markdown pre{white-space:pre-wrap;background:#090d17;padding:12px;border-radius:10px;overflow:auto}.markdown code{background:#20263a;padding:2px 5px;border-radius:5px}.markdown ul{padding-left:22px;list-style:disc}.markdown h1,.markdown h2,.markdown h3{font-weight:700;margin:.8rem 0}
